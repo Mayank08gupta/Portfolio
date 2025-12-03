@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mayank Gupta — Portfolio</title>
+  <style>
+    :root {
+      --royal-bg: #0a0f24;
+      --royal-card: #11182e;
+      --royal-glow: #1c2750;
+      --primary: #8a5bff;
+      --secondary: #05f0ff;
+      --text: #e8ecf7;
+      --muted: #9aa7c8;
+      font-family: "Inter", sans-serif;
+    }
+
+    body {
+      margin: 0;
+      background: var(--royal-bg);
+      color: var(--text);
+      overflow-x: hidden;
+    }
+
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      padding: 18px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: rgba(10, 15, 36, 0.65);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+      z-index: 1000;
+    }
+
+    nav a {
+      margin-left: 18px;
+      font-weight: 600;
+      text-decoration: none;
+      color: var(--text);
+      padding: 8px 14px;
+      border-radius: 8px;
+      transition: 0.2s;
+    }
+    nav a:hover {
+      background: rgba(255, 255, 255, 0.08);
+    }
+
+    main {
+      padding-top: 120px;
+      max-width: 1250px;
+      margin: auto;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 30px;
+    }
+    .hero h1 {
+      font-size: 3rem;
+      background: linear-gradient(90deg, var(--secondary), var(--primary));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .royal-section {
+      margin: 40px 0;
+      padding: 30px;
+      background: var(--royal-card);
+      border-radius: 18px;
+      box-shadow: 0 0 25px var(--royal-glow);
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 22px;
+      margin-top: 20px;
+    }
+
+    .project-card {
+      background: #0f1533;
+      border-radius: 16px;
+      padding: 14px;
+      box-shadow: 0 0 15px #0b1130;
+      transition: 0.3s;
+    }
+    .project-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 0 25px #1d2a6b;
+    }
+
+    .project-card img {
+      width: 100%;
+      height: 180px;
+      border-radius: 12px;
+      object-fit: cover;
+      margin-bottom: 10px;
+    }
+
+    .exp-card img {
+      width: 180px;
+      height: auto;
+      margin-bottom: 10px;
+    }
+
+    .exp-card {
+      display: flex;
+      gap: 20px;
+      background: #0f1533;
+      padding: 20px;
+      border-radius: 16px;
+      box-shadow: 0 0 20px #101633;
+      transition: 0.3s;
+    }
+    .exp-card:hover {
+      box-shadow: 0 0 30px #283692;
+    }
+
+    /* Popup */
+    #welcomePopup {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.7);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 2000;
+    }
+    #welcomePopup .card {
+      background: var(--royal-card);
+      padding: 30px;
+      border-radius: 14px;
+      text-align: center;
+      box-shadow: 0 0 20px var(--royal-glow);
+    }
+
+    .btn {
+      background: linear-gradient(90deg, var(--secondary), var(--primary));
+      padding: 10px 18px;
+      color: white;
+      border-radius: 10px;
+      border: none;
+      cursor: pointer;
+      margin-top: 10px;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h2 style="margin:0;color:var(--secondary)">Mayank Gupta</h2>
+  <nav>
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- Popup -->
+<div id="welcomePopup">
+  <div class="card">
+    <h2>Welcome to My Portfolio</h2>
+    <p>Explore my work & experience</p>
+  </div>
+</div>
+
+<main>
+
+  <section class="hero">
+    <h3>Computer Science & IoT student with strong technical expertise in Java, C++, Frontend/Backend Development, Hibernate, JDBC, DBMS, Operating Systems, and modern IoT technologies.
+Highly motivated and confident in delivering high-quality work, with strong problem-solving abilities, quick learning skills, and a passion for building efficient, scalable software solutions.
+Actively seeking a Software Engineer or any technology-focused role where I can apply my skills, contribute to impactful projects, and grow as a professional in a dynamic tech environment.</h3>
+    <p style="color:var(--muted)">Full‑Stack Developer • Prompt Engineer • IoT Enthusiast</p>
+  </section>
+
+  <!-- PROJECTS SECTION -->
+  <section class="royal-section" id="projects">
+    <h2 style="margin:0 0 14px 0">✨ Projects</h2>
+
+    <div class="projects-grid">
+
+      <!-- IoT Project -->
+      <div class="project-card" onclick="window.location.href='iot.html'" style="cursor:pointer;">
+        <img src="iot.png" alt="IoT Project" />
+        <h3>Smart Agriculture IoT System</h3>
+        <p style="color:var(--muted)">A smart farm monitoring system using sensors & automation.</p>
+      </div>
+
+      <!-- Food Ordering App -->
+       
+   <div class="project-card" onclick="window.location.href='food.html'" style="cursor:pointer;">
+    <img src="foodapp.webp" alt="Food App" />
+    <h3>Food Ordering Web App</h3>
+    <p style="color:var(--muted)">A modern UI food order system with cart & animations.</p>
+</div>
+
+      <!-- Blood Donation Portal -->
+     <div class="project-card" onclick="window.location.href='blood.html'" style="cursor:pointer;">
+      <img src="blooddonor.png" alt="Blood Donor" />
+      <h3>Blood Donation Management System</h3>
+      <p style="color:var(--muted)">A full-stack blood request & donor match portal.</p>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE SECTION -->a
+  <section class="royal-section" id="experience">
+    <h2 style="margin:0 0 14px 0">💼 Experience</h2>
+
+        <div class="exp-card" onclick="window.location.href='experience.html'" style="cursor:pointer;">
+      <img src="outlier.png" alt="Outlier Experience" />
+      <div>
+        <h3>Prompt Engineer — Outlier</h3>
+        <p style="color:var(--muted)">Designed prompts, evaluation workflows & enhanced LLM accuracy using structured testing pipelines.</p>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- CONTACT -->
+ 
+<section class="royal-section" id="contact">
+  <h2>📩 Contact</h2>
+  <p>Email: 
+    <a style="color:var(--secondary)" href="mailto:mayank2308gupta@gmail.com">
+      mayank2308gupta@gmail.com
+    </a>
+  </p>
+  <p>LinkedIn: 
+    <a style="color:var(--secondary)" href="https://linkedin.com/in/mayank-gupta-163982248">
+      linkedin.com/in/mayank-gupta-163982248
+    </a>
+  </p>
+</section>
+
+
+  <!-- SKILLS SECTION -->
+  <section class="royal-section" id="skills">
+    <h2>💡 Skills</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;margin-top:20px;">
+
+      <div class="project-card" style="text-align:center;">
+        <h3>Programming</h3>
+        <p style="color:var(--muted)">Java, C++, C</p>
+      </div>
+
+      <div class="project-card" style="text-align:center;">
+        <h3>Frameworks</h3>
+        <p style="color:var(--muted)">Spring Boot, React.js, Hibernate</p>
+      </div>
+
+      <div class="project-card" style="text-align:center;">
+        <h3>Databases</h3>
+        <p style="color:var(--muted)">Oracle, MongoDB, MySQL, SQL</p>
+      </div>
+
+      <div class="project-card" style="text-align:center;">
+        <h3>Core Subjects</h3>
+        <p style="color:var(--muted)">DSA, Operating Systems, DBMS, OOP</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SOCIAL LINKS -->
+  <section class="royal-section" id="socials">
+    <h2>🌐 Social Profiles</h2>
+    <div style="display:flex;gap:30px;flex-wrap:wrap;align-items:center;">
+      
+         <a href="https://linkedin.com/in/mayank-gupta-163982248" style="text-decoration:none;color:var(--secondary);display:flex;align-items:center;gap:12px;">
+        <img src="linkedin.webp" style="width:45px;height:45px;border-radius:8px;"> LinkedIn
+      </a>
+ 
+      <a href="https://github.com/Mayank08gupta" style="text-decoration:none;color:var(--secondary);display:flex;align-items:center;gap:12px;">
+        <img src="git.jpg" style="width:45px;height:45px;border-radius:8px;"> GitHub
+      </a>
+
+      <a href="https://leetcode.com/Mayank_303" style="text-decoration:none;color:var(--secondary);display:flex;align-items:center;gap:12px;">
+        <img src="leetcode.png" style="width:45px;height:45px;border-radius:8px;"> LeetCode
+      </a>
+
+    
+    </div>
+  </section>
+
+</main>
+
+<script>
+  // Auto hide popup in 3 secs or on click
+  const popup = document.getElementById("welcomePopup");
+  popup.style.display = "flex";
+  setTimeout(() => popup.style.display = "none", 3000);
+  popup.addEventListener("click", () => popup.style.display = "none");
+</script>
+
+</body>
+</html>

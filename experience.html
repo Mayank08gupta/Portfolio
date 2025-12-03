@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Experience — Outlier</title>
+  <style>
+    :root {
+      --royal-bg: #0a0f24;
+      --royal-card: #11182e;
+      --royal-glow: #1c2750;
+      --primary: #8a5bff;
+      --secondary: #05f0ff;
+      --text: #e8ecf7;
+      --muted: #9aa7c8;
+      font-family: "Inter", sans-serif;
+    }
+
+    body {
+      margin: 0;
+      background: var(--royal-bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding-bottom: 60px;
+      overflow-x: hidden;
+    }
+
+    header {
+      padding: 20px;
+      text-align: center;
+      background: rgba(10,15,36,0.55);
+      backdrop-filter: blur(10px);
+      box-shadow: 0 0 15px var(--royal-glow);
+    }
+
+    h1 {
+      font-size: 2.4rem;
+      background: linear-gradient(90deg, var(--secondary), var(--primary));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      text-align: center;
+    }
+
+    .section {
+      max-width: 900px;
+      margin: 30px auto;
+      padding: 25px;
+      background: var(--royal-card);
+      border-radius: 18px;
+      box-shadow: 0 0 25px var(--royal-glow);
+    }
+
+    .section h2 {
+      color: var(--secondary);
+      margin-top: 0;
+    }
+
+    .exp-card {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      padding: 20px;
+      border-radius: 16px;
+      background: #0f1533;
+      box-shadow: 0 0 20px #101633;
+      transition: 0.3s;
+    }
+
+    .exp-card:hover {
+      box-shadow: 0 0 30px #283692;
+    }
+
+    .back {
+      display: inline-block;
+      margin: 20px;
+      padding: 10px 20px;
+      background: linear-gradient(90deg, var(--secondary), var(--primary));
+      border-radius: 10px;
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+    }
+
+    /* Popup */
+    #welcomePopup {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.7);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 2000;
+    }
+    #welcomePopup .card {
+      background: var(--royal-card);
+      padding: 30px;
+      border-radius: 14px;
+      text-align: center;
+      box-shadow: 0 0 20px var(--royal-glow);
+    }
+
+    /* Real-time counter style */
+    .realtime {
+      font-size: 1.8rem;
+      font-weight: bold;
+      color: var(--secondary);
+      text-align: center;
+      margin-top: 15px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Experience — Outlier</h1>
+</header>
+
+<!-- Popup -->
+<div id="welcomePopup">
+  <div class="card">
+    <h2>Welcome to My Experience</h2>
+    <p>Explore my work at Outlier and skills applied</p>
+  </div>
+</div>
+
+<main>
+  <section class="section">
+    <h2>💼 Role: Prompt Engineer | Outlier</h2>
+    <p><strong>Nov 2024 – May 2025</strong></p>
+    <div class="exp-card">
+      <p>Developed software solutions using C++ and implemented database operations with SQL.</p>
+      <p>Designed and maintained data structures and workflows for efficient application performance.</p>
+      <p>Applied problem-solving and computational skills to optimize development processes.</p>
+      <p>Worked on projects involving IoT systems and embedded computing applications.</p>
+      <p>Enhanced prompt engineering pipelines to improve LLM accuracy and evaluation metrics.</p>
+      <p>Implemented real-time monitoring dashboards for IoT and data-driven applications.</p>
+      <p>Collaborated with cross-functional teams to deploy production-ready solutions.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>🛠 Skills & Tools Applied</h2>
+    <ul>
+      <li>Programming: C++, Java</li>
+      <li>Databases: MySQL, SQL Queries</li>
+      <li>Frameworks: Spring Boot (backend services)</li>
+      <li>IoT: Embedded programming, sensors, real-time data collection</li>
+      <li>LLM & Prompt Engineering: Designing structured prompts & evaluation</li>
+      <li>Version Control: Git, GitHub</li>
+      <li>Project Workflow: Agile methodologies, documentation & testing</li>
+    </ul>
+  </section>
+
+  <section class="section">
+    <h2>📊 Real-Time Data Demo</h2>
+    <p>Simulated real-time IoT/analytics data updates:</p>
+    <div class="realtime" id="realtimeCounter">0</div>
+  </section>
+
+  <section class="section">
+    <h2>🚀 Achievements & Highlights</h2>
+    <ul>
+      <li>Optimized code performance reducing computation time by 25%</li>
+      <li>Designed robust workflows for IoT systems and prompt evaluation pipelines</li>
+      <li>Successfully deployed production-ready applications for internal tools</li>
+      <li>Integrated live dashboards for monitoring real-time sensor and application data</li>
+    </ul>
+  </section>
+
+  <a href="index.html" class="back">⬅ Back to Home</a>
+</main>
+
+<script>
+  // Show popup on page load
+  const popup = document.getElementById("welcomePopup");
+  popup.style.display = "flex";
+  setTimeout(() => popup.style.display = "none", 3000);
+  popup.addEventListener("click", () => popup.style.display = "none");
+
+  // Real-time moving data simulation
+  const counter = document.getElementById("realtimeCounter");
+  let value = 0;
+  setInterval(() => {
+    value += Math.floor(Math.random() * 5) + 1; // random increment
+    counter.innerText = value;
+  }, 1000);
+</script>
+
+</body>
+</html>

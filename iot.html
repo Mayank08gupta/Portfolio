@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Agriculture IoT System — Project</title>
+  <style>
+    :root {
+      --royal-bg: #0a0f24;
+      --royal-card: #11182e;
+      --royal-glow: #1c2750;
+      --primary: #8a5bff;
+      --secondary: #05f0ff;
+      --text: #e8ecf7;
+      --muted: #9aa7c8;
+      font-family: "Inter", sans-serif;
+    }
+
+    body {
+      margin: 0;
+      background: var(--royal-bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding-bottom: 60px;
+    }
+
+    header {
+      padding: 20px;
+      text-align: center;
+      background: rgba(10,15,36,0.55);
+      backdrop-filter: blur(10px);
+      box-shadow: 0 0 15px var(--royal-glow);
+    }
+
+    h1 {
+      font-size: 2.4rem;
+      background: linear-gradient(90deg, var(--secondary), var(--primary));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      text-align: center;
+    }
+
+    .section {
+      max-width: 900px;
+      margin: 30px auto;
+      padding: 25px;
+      background: var(--royal-card);
+      border-radius: 18px;
+      box-shadow: 0 0 25px var(--royal-glow);
+    }
+
+    .section h2 {
+      color: var(--secondary);
+      margin-top: 0;
+    }
+
+    .hero-img {
+      width: 100%;
+      border-radius: 14px;
+      margin-top: 15px;
+      box-shadow: 0 0 20px #000;
+      object-fit: cover;
+      height: 280px;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    .back {
+      display: inline-block;
+      margin: 20px;
+      padding: 10px 20px;
+      background: linear-gradient(90deg, var(--secondary), var(--primary));
+      border-radius: 10px;
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Smart Agriculture IoT System</h1>
+</header>
+
+<div class="section">
+  <h2>📌 Project Overview</h2>
+  <p>The Smart Agriculture IoT System is designed to automate and modernize farm monitoring using IoT sensors, cloud connectivity, and real‑time data analytics. It captures essential parameters like soil moisture, temperature, humidity, and water level, helping farmers make accurate decisions and improve crop yield.</p>
+  <img src="iot.png" class="hero-img" alt="IoT Image" />
+</div>
+
+<div class="section">
+  <h2>🌾 Real‑Life Use Cases</h2>
+  <ul>
+    <li>Smart irrigation automation based on soil moisture readings</li>
+    <li>Temperature and humidity monitoring for greenhouse farming</li>
+    <li>Real‑time crop health tracking</li>
+    <li>Water level monitoring in tanks for efficient usage</li>
+    <li>Alerts and notifications for critical changes</li>
+  </ul>
+</div>
+
+<div class="section">
+  <h2>⚙️ Technologies Used</h2>
+  <ul>
+    <li><strong>Programming:</strong> C, Java</li>
+    <li><strong>Framework:</strong> Spring Boot (Dashboard)</li>
+    <li><strong>Database:</strong> MySQL</li>
+    <li><strong>Hardware:</strong> Arduino/NodeMCU, Soil Moisture Sensor, DHT11 Sensor</li>
+    <li><strong>Communication:</strong> Wi‑Fi / MQTT</li>
+  </ul>
+</div>
+
+<div class="section">
+  <h2>🏗 Architecture Flow</h2>
+  <ul>
+    <li><strong>IoT Sensors</strong> → Collect farm data</li>
+    <li><strong>Microcontroller</strong> (NodeMCU/Arduino) → Processes sensor readings</li>
+    <li><strong>Cloud / Server</strong> → Sends processed data to backend</li>
+    <li><strong>Spring Boot Web App</strong> → Displays real‑time dashboard</li>
+    <li><strong>User</strong> → Monitors and controls irrigation</li>
+  </ul>
+</div>
+
+<div class="section">
+  <h2>✨ Key Features</h2>
+  <ul>
+    <li>Live sensor monitoring</li>
+    <li>Graphical dashboards for environmental data</li>
+    <li>Automatic irrigation control</li>
+    <li>Water tank level alerts</li>
+    <li>Secure cloud-based data storage</li>
+  </ul>
+</div>
+
+<div class="section">
+  <h2>🚀 Future Enhancements</h2>
+  <ul>
+    <li>AI‑based crop health prediction</li>
+    <li>Integration with drone imaging</li>
+    <li>Mobile app for remote monitoring</li>
+    <li>Automated fertilizer supply system</li>
+  </ul>
+</div>
+
+<a href="index.html" class="back">⬅ Back to Home</a>
+
+</body>
+</html>

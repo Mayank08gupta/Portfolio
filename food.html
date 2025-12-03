@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Food Ordering Web App — Project</title>
+  <style>
+    :root {
+      --royal-bg: #0a0f24;
+      --royal-card: #11182e;
+      --royal-glow: #1c2750;
+      --primary: #8a5bff;
+      --secondary: #05f0ff;
+      --text: #e8ecf7;
+      --muted: #9aa7c8;
+      font-family: "Inter", sans-serif;
+    }
+    body {
+      margin: 0;
+      background: var(--royal-bg);
+      color: var(--text);
+      padding-bottom: 60px;
+      line-height: 1.6;
+    }
+    header {
+      padding: 20px;
+      text-align: center;
+      background: rgba(10,15,36,0.55);
+      backdrop-filter: blur(10px);
+      box-shadow: 0 0 15px var(--royal-glow);
+    }
+    h1 {
+      font-size: 2.4rem;
+      background: linear-gradient(90deg, var(--secondary), var(--primary));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      text-align: center;
+    }
+    .section {
+      max-width: 900px;
+      margin: 30px auto;
+      padding: 25px;
+      background: var(--royal-card);
+      border-radius: 18px;
+      box-shadow: 0 0 25px var(--royal-glow);
+    }
+    .section h2 {
+      color: var(--secondary);
+      margin-top: 0;
+    }
+    .hero-img {
+      width: 100%;
+      height: 280px;
+      border-radius: 14px;
+      object-fit: cover;
+      margin-top: 15px;
+      box-shadow: 0 0 20px black;
+    }
+    .back {
+      display: inline-block;
+      margin: 20px;
+      padding: 10px 20px;
+      background: linear-gradient(90deg, var(--secondary), var(--primary));
+      border-radius: 10px;
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Food Ordering Web Application</h1>
+</header>
+
+<div class="section">
+  <h2>📌 Project Overview</h2>
+  <p>
+    The Food Ordering Web App is an interactive and user-friendly platform that allows users to browse food items, add them to a cart, place online orders, and track total costs. The interface is designed with a modern responsive UI that focuses on seamless navigation and fast interaction.
+  </p>
+  <img src="foodapp.webp" class="hero-img" alt="Food App Image" />
+</div>
+
+<div class="section">
+  <h2>🍽 Real-Life Use Cases</h2>
+  <ul>
+    <li>Restaurants and cloud kitchens to accept online orders</li>
+    <li>College canteens to automate ordering queues</li>
+    <li>Cafés to allow pre-orders and digital menus</li>
+    <li>Food delivery startups for MVP platforms</li>
+  </ul>
+</div>
+
+<div class="section">
+  <h2>⚙️ Technologies Used (Based on Resume)</h2>
+  <ul>
+    <li><strong>Frontend:</strong> HTML, CSS, JavaScript (interactive UI)</li>
+    <li><strong>Backend/Logic:</strong> Java (core programming and order handling)</li>
+    <li><strong>Framework:</strong> Spring Boot</li>
+    <li><strong>Database:</strong> MySQL</li>
+    <li><strong>Concepts Used:</strong> OOP, Data Handling, REST API (optional integration)</li>
+  </ul>
+</div>
+
+<div class="section">
+  <h2>🏗 Architecture Flow</h2>
+  <ul>
+    <li><strong>User Interface</strong> → User selects food items</li>
+    <li><strong>Order Module</strong> → Calculates price, quantity, and cart total</li>
+    <li><strong>Spring Boot Backend</strong> → Stores order details in MySQL</li>
+    <li><strong>Database</strong> → Maintains items, users, and transaction history</li>
+    <li><strong>Confirmation Page</strong> → Displays order summary</li>
+  </ul>
+</div>
+
+<div class="section">
+  <h2>✨ Key Features</h2>
+  <ul>
+    <li>Fully responsive modern UI</li>
+    <li>Dynamic cart system</li>
+    <li>Real-time price updates</li>
+    <li>Search and filter options for menu items</li>
+    <li>Order summary with tax and total</li>
+  </ul>
+</div>
+
+<div class="section">
+  <h2>🚀 Future Improvements</h2>
+  <ul>
+    <li>Integrating online payment gateway</li>
+    <li>Adding delivery partner tracking</li>
+    <li>AI-based food recommendations</li>
+    <li>User authentication & order history</li>
+  </ul>
+</div>
+
+<a href="index.html" class="back">⬅ Back to Home</a>
+
+</body>
+</html>
